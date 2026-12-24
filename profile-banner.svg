@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-labelledby="title desc">
+  <title id="title">sihaqcil-cp · Web 安全与后端开发</title>
+  <desc id="desc">深蓝色网格上，青绿色节点通过电路走线相连。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25" gradientUnits="objectBoundingBox"><stop stop-color="#0b1729"/><stop offset="1" stop-color="#123343"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9acacd" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1000" height="232" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="232" rx="16" fill="url(#grid)"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <path d="M44 45h34" stroke="#72e5bc" stroke-width="4"/>
+    <text x="91" y="50" font-size="14" letter-spacing="2.2" fill="#a6f2d7">ENGINEERING NOTES</text>
+    <text x="41" y="131" font-family="system-ui, sans-serif" font-weight="700" font-size="73" letter-spacing="-3" fill="#f1f7fa">sihaqcil-cp</text>
+    <text x="46" y="181" font-size="22" fill="#bfd6e2">Web Security  /  Backend</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#426878" stroke-width="2">
+      <path d="M588 48h85l32 32h83l24-24h126"/><path d="M545 187h117l32-32h90l24 24h158"/>
+      <path d="M657 116h92l29 29h78l35-35h75"/><path d="M802 12l56 56h42l22 22h44"/>
+    </g>
+    <g stroke="#79e5be" stroke-width="3">
+      <path d="M582 116h72l36-36h64l34 34h60l37-37h61"/>
+      <path d="M652 116l34 34v30l24 24h73" stroke-opacity=".72"/>
+    </g>
+    <g fill="#102d39" stroke="#87f2ca" stroke-width="3">
+      <circle cx="582" cy="116" r="5"/><circle cx="654" cy="116" r="7"/><circle cx="754" cy="80" r="5"/>
+      <circle cx="848" cy="114" r="7"/><circle cx="946" cy="77" r="5"/><circle cx="783" cy="204" r="5"/>
+    </g>
+  </g>
+</svg>
